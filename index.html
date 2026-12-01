@@ -1,61 +1,56 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>HistoryInCode</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      max-width: 900px;
-      margin: 60px auto;
-      padding: 20px;
-      line-height: 1.6;
-      color: #333;
-      background: #f7f7f7;
-    }
-    header {
-      border-bottom: 3px solid #40566e;
-      padding-bottom: 20px;
-    }
-    h1 { color: #263d55; }
-    .project {
-      background: white;
-      padding: 20px;
-      margin-top: 25px;
-      border-radius: 8px;
-    }
-    a { color: #245b88; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>HistoryInCode</title>
+<meta name="description" content="Historical research, information and digital projects.">
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@400;700&family=Alegreya+Sans:wght@400;500;700&family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--paper:#efe5ca;--deep:#e3d4ad;--ink:#2a2017;--soft:#5e4d37;--rule:#b9a47c;--roy:#b0202e;--inlay:#f8f2e2;--focus:#1f4e79;
+--fd:"IM Fell English",Georgia,serif;--fs:"IM Fell English SC",Georgia,serif;--fb:"Alegreya",Georgia,serif;--fu:"Alegreya Sans","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:linear-gradient(var(--paper),var(--deep));background-attachment:fixed;min-height:100svh;color:var(--ink);font-family:var(--fb);font-size:16px;
+padding:max(30px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(50px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));display:flex;justify-content:center;align-items:flex-start}
+:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
+.page{width:min(780px,100%);background:var(--inlay);border:1px solid var(--rule);box-shadow:0 4px 18px rgba(40,28,10,.22);padding:40px 44px}
+header{border-bottom:3px double var(--ink);padding-bottom:14px;margin-bottom:22px}
+h1{font:400 clamp(32px,6vw,46px)/1.05 var(--fd);margin:0}
+.sub{font:italic 17px var(--fd);color:var(--soft);margin-top:6px}
+h2{font:400 17px var(--fs);letter-spacing:.06em;margin:0 0 10px;color:var(--soft)}
+.g{display:grid;grid-template-columns:auto 1fr;gap:4px 16px;padding:14px 0;border-bottom:1px dotted var(--rule)}
+.dot{width:22px;height:22px;margin-top:6px;border-radius:50%;border:1.4px solid var(--ink);background:var(--roy);box-shadow:0 0 0 1.5px var(--inlay),0 1px 3px 1px rgba(40,28,10,.35)}
+.dot.u{background:var(--inlay);border:1.6px dashed var(--soft);box-shadow:none}
+.g h3{font:400 24px var(--fd);margin:0}
+.g h3 a{color:var(--ink);text-decoration-color:var(--rule);text-underline-offset:4px}
+.g h3 a:hover{color:var(--roy)}
+.g p{grid-column:2;margin:0;line-height:1.5;color:var(--soft)}
+.soon h3{color:var(--soft);font-style:italic}
+figure{grid-column:2;margin:12px 0 4px}
+figure a{display:block;border:1px solid var(--ink);outline:1px solid var(--ink);outline-offset:4px;background:var(--deep);line-height:0;margin:5px 5px 0}
+figure img{width:100%;height:auto;display:block;filter:sepia(.12) saturate(.92)}
+figure a:hover img{filter:sepia(.05) saturate(1)}
+figcaption{margin-top:12px;font:12.5px/1.4 var(--fu);color:var(--soft);display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 14px}
+.go{display:inline-flex;align-items:center;gap:10px;padding:7px 16px 7px 8px;border:1px solid var(--roy);background:var(--roy);color:#fff8ec;border-radius:999px;text-decoration:none;font:700 14.5px var(--fu);grid-column:2;justify-self:start;margin-top:10px;box-shadow:0 2px 6px rgba(90,20,20,.25)}
+.go i{width:24px;height:24px;border-radius:50%;background:#fff8ec;color:var(--roy);display:inline-flex;align-items:center;justify-content:center;font-size:10px;padding-left:2px;font-style:normal}
+.go:hover{background:#8f1824}
+footer{margin-top:22px;font:13px/1.5 var(--fu);color:var(--soft)}
+@media(max-width:560px){.page{padding:28px 20px}.g{grid-template-columns:1fr}.g p,figure,.go{grid-column:1}.g>.dot{display:none}}
+</style>
 </head>
 <body>
-  <header>
-    <h1>HistoryInCode</h1>
-    <p>Historical research, information and digital projects.</p>
-  </header>
-
-  <main>
-    <h2>Projects</h2>
-
-    <div class="project">
-      <h3>English Civil War Sieges Map</h3>
-      <p>
-        An interactive map documenting the sieges of the
-        English Civil War, with historical information
-        and supporting research.
-      </p>
-      <p>
-        <a href="/ecw-sieges-map/">
-          Explore the English Civil War Sieges Map
-        </a>
-      </p>
-    </div>
-
-    <h2>More projects coming soon</h2>
-    <p>Further historical research and digital projects
-    will be added here.</p>
-    <p>Compiled and Created by Stephen Charnock.  Email: HistoryInCode@manchester.aluminate.net</p>
-  </main>
+<main class="page">
+<header><h1>HistoryInCode</h1><div class="sub">Historical research, information and digital projects.</div></header>
+<h2>Projects</h2>
+<article class="g"><span class="dot"></span><h3><a href="https://historyincode.net/ecw-sieges-map/">English Civil War Sieges Map</a></h3>
+<p>An interactive map documenting the sieges of the English Civil War, with historical information and supporting research.</p>
+<figure><a href="https://historyincode.net/ecw-sieges-map/"><img src="images/ecw-sieges-map.jpg" width="1000" height="579" alt="Screenshot of the English Civil War Sieges Map: a parchment-style map of Britain and Ireland with coloured circles marking sieges, and a side panel with filters."></a>
+<figcaption><span>The map, with sieges marked by side and filtered by year.</span></figcaption></figure>
+<a class="go" href="https://historyincode.net/ecw-sieges-map/"><i>▶</i>Explore the map</a></article>
+<article class="g soon"><span class="dot u"></span><h3>More projects coming soon</h3>
+<p>Further historical research and digital projects will be added here.</p></article>
+<footer>Compiled and created by Stephen Charnock.<br>Email: <a href="mailto:HistoryInCode@manchester.aluminate.net" style="color:var(--roy)">HistoryInCode@manchester.aluminate.net</a></footer>
+</main>
 </body>
 </html>
